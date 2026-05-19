@@ -32,27 +32,29 @@ const Hero = () => {
         {/* Text Container */}
         <div className="max-w-2xl w-full flex flex-col items-center text-center md:items-end md:text-right">
           
-          {/* Huge Serif Headline */}
-          <motion.h1 
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.2, delay: 0.1, ease: "easeOut" }}
-            className="text-5xl md:text-8xl lg:text-[100px] font-bold text-[#1A1A1A] mb-2 md:mb-4 leading-none"
-            style={{ fontFamily: "'Playfair Display', serif" }}
-          >
-            R.C. Paul Kanagaraj.
-          </motion.h1>
-          
-          {/* Accent Sub-headline */}
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.2, delay: 0.3, ease: "easeOut" }}
-            className="text-xl md:text-4xl text-[#D4AF37] mb-6"
-            style={{ fontFamily: "'Playfair Display', serif" }}
-          >
-            Champion of Justice & People.
-          </motion.h2>
+          <div className="flex flex-col items-center text-center w-full md:w-auto">
+            {/* Huge Serif Headline */}
+            <motion.h1 
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 1.2, delay: 0.1, ease: "easeOut" }}
+              className="text-5xl md:text-8xl lg:text-[100px] font-bold text-[#1A1A1A] mb-2 md:mb-4 leading-none text-center"
+              style={{ fontFamily: "'Playfair Display', serif" }}
+            >
+              R.C. Paul Kanagaraj.
+            </motion.h1>
+            
+            {/* Accent Sub-headline */}
+            <motion.h2
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 1.2, delay: 0.3, ease: "easeOut" }}
+              className="text-xl md:text-4xl text-[#D4AF37] mb-6 text-center"
+              style={{ fontFamily: "'Playfair Display', serif" }}
+            >
+              President of <span className="font-sans tracking-wide font-medium">MHAA</span>
+            </motion.h2>
+          </div>
 
           {/* Description */}
           <motion.p
