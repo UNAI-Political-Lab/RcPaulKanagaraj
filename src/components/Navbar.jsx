@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link, useLocation } from 'react-router-dom';
+import advologo from '../advologo.jpg';
 
 const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -24,31 +25,11 @@ const Navbar = () => {
       
       {/* Logo / Name */}
       <Link to="/" className="flex items-center space-x-3 md:space-x-4 group">
-        <svg 
-          viewBox="0 0 100 100" 
-          className="w-10 h-10 md:w-12 md:h-12 shadow-xl rounded-full group-hover:scale-105 transition-transform duration-300 shrink-0" 
-          fill="none" 
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <circle cx="50" cy="50" r="50" fill="#1A1A1A"/>
-          <defs>
-            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#F2D06B" />
-              <stop offset="40%" stopColor="#D4AF37" />
-              <stop offset="100%" stopColor="#8A6D1C" />
-            </linearGradient>
-          </defs>
-          <circle cx="50" cy="50" r="43" fill="none" stroke="url(#goldGrad)" strokeWidth="2.5"/>
-          <circle cx="50" cy="50" r="46.5" fill="none" stroke="url(#goldGrad)" strokeWidth="0.5" opacity="0.6"/>
-          
-          <g>
-            {/* Advocate Bands */}
-            <polygon points="48,34 36,76 22,73 40,31" fill="#FFFFFF" />
-            <polygon points="52,34 64,76 78,73 60,31" fill="#FFFFFF" />
-            {/* Collar with negative space cutout stroke */}
-            <path d="M 28 24 C 38 32 62 32 72 24 L 78 30 C 64 42 36 42 22 30 Z" fill="#FFFFFF" stroke="#1A1A1A" strokeWidth="2.5" strokeLinejoin="round" />
-          </g>
-        </svg>
+        <img 
+          src={advologo} 
+          alt="R.C. Paul Kanagaraj Logo" 
+          className="w-10 h-10 md:w-12 md:h-12 shadow-xl rounded-full object-cover group-hover:scale-105 transition-transform duration-300 shrink-0 border border-gray-100" 
+        />
         <span 
           className="text-xl md:text-2xl font-bold text-[#1A1A1A] tracking-tight group-hover:text-[#D4AF37] transition-colors"
           style={{ fontFamily: "'Playfair Display', serif" }}
