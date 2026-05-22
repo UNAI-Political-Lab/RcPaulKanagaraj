@@ -45,18 +45,18 @@ const PoliticalJourney = () => {
           {/* Right: Details */}
           <div className="w-full md:w-2/3 md:pl-12 md:border-l border-gray-200">
             <div className="flex justify-between items-center mb-6">
-              <h4 className="text-xl font-semibold text-gray-800">State President, BJP Legal Wing</h4>
-              <span className="text-sm font-medium text-gray-500">2020 — Present</span>
+              <h4 className="text-xl font-semibold text-gray-800">State Vice-President, Tamil Nadu BJP</h4>
+              <span className="text-sm font-medium text-gray-500">2021 — Present</span>
             </div>
             
             <ul className="space-y-4 text-gray-600 font-light leading-relaxed">
               <li className="flex items-start">
                 <span className="text-[#D4AF37] mr-3 mt-1 text-xs">◆</span>
-                <span>Appointed as the President of the BJP's Legal Wing in Tamil Nadu.</span>
+                <span>Appointed as the State Vice-President of the Tamil Nadu BJP in 2021.</span>
               </li>
               <li className="flex items-start">
                 <span className="text-[#D4AF37] mr-3 mt-1 text-xs">◆</span>
-                <span>Consistently mobilized the legal fraternity in support of nationalist policies and democratic integrity.</span>
+                <span>Served as the State President of the BJP Legal Wing until 2019, mobilizing the legal fraternity in support of democratic integrity.</span>
               </li>
               <li className="flex items-start">
                 <span className="text-[#D4AF37] mr-3 mt-1 text-xs">◆</span>
